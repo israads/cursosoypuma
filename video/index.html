@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SOYPUMA: la portada antes y ahora</title>
+<meta name="description" content="Un puma rompe la portada anterior de SOYPUMA y muestra la nueva. Míralo en 47 segundos.">
+<link rel="canonical" href="https://israads.github.io/cursosoypuma/video/">
+<meta name="theme-color" content="#071836">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta property="og:site_name" content="SOYPUMA">
+<meta property="og:title" content="SOYPUMA: la portada antes y ahora">
+<meta property="og:description" content="Un puma rompe la portada anterior y muestra la nueva. Míralo en 47 segundos.">
+<meta property="og:url" content="https://israads.github.io/cursosoypuma/video/">
+<meta property="og:image" content="https://israads.github.io/cursosoypuma/video/portada.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta property="og:image:alt" content="Un puma salta a través de la página anterior rasgada, junto al texto Antes y ahora.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="preload" href="../assets/fonts/outfit-var.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Outfit;src:url(../assets/fonts/outfit-var.woff2) format("woff2");font-weight:100 900;font-display:swap}
+*{box-sizing:border-box;margin:0}
+body{min-height:100svh;background:#071836;color:#fff;font-family:Outfit,system-ui,sans-serif;padding:clamp(16px,3vw,32px)}
+main,header{width:min(100%,calc((100svh - 250px)*16/9),1440px);min-width:min(100%,720px);margin-inline:auto}
+.marca{display:inline-flex;align-items:center;gap:12px;color:inherit;text-decoration:none;font-weight:800;font-size:22px}
+.marca img{width:36px;height:40px}
+h1{font-weight:800;font-size:clamp(30px,4.2vw,56px);line-height:1.04;letter-spacing:-.025em;margin:20px 0;text-wrap:balance}
+video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#02060f}
+.boton{display:inline-block;margin-top:24px;padding:16px 28px;border-radius:999px;background:#f2b53f;color:#071836;font-weight:700;font-size:18px;text-decoration:none}
+.boton:hover{background:#ffc75a}
+a:focus-visible,video:focus-visible{outline:3px solid #fff;outline-offset:4px}
+</style>
+</head>
+<body>
+<header><a class="marca" href="../"><img src="../assets/img/logo-blanco.webp" width="145" height="160" alt=""><span>SOYPUMA</span></a></header>
+<main>
+<h1>La portada, antes y ahora</h1>
+<video controls playsinline preload="metadata" width="1920" height="1080" poster="portada.jpg" aria-label="Video de 47 segundos con música y sin voz: un puma rompe la portada anterior y aparece la nueva">
+<source src="soypuma-antes-y-ahora.mp4" type="video/mp4">
+<a href="soypuma-antes-y-ahora.mp4">Descargar el video</a>
+</video>
+<a class="boton" href="../">Ver la portada nueva</a>
+</main>
+</body>
+</html>
